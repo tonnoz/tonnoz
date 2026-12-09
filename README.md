@@ -37,8 +37,4 @@ src="https://github.com/devicons/devicon/blob/master/icons/kotlin/kotlin-origina
 - X: [https://x.com/tonnoz](https://x.com/tonnoz)
 
 ## ⚙️ &nbsp;GitHub Analytics
-<p>
-<a href="https://github.com/tonnoz">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=tonnoz&show_icons=true&theme=vue-dark&include_all_commits=true&count_private=true" />
-</a>
-</p>
+[![GitHubCard](https://githubcard.com/tonnoz.svg)](https://githubcard.com/tonnoz/card?utm_source=github&utm_medium=readme)
