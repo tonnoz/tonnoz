@@ -19,7 +19,7 @@ Whenever I am not coding [I build and fly fpv drones](https://youtube.com/c/tonn
 - [RouteSketcher 🚀](https://routesketcher.com) : GPS art made easy
 - [ECHO-9 game](https://echo9.tonnoz.com]) : Keyboard + phone controlled web game
 - [FpvBuddy 🚀](https://fpvbuddy.app) : Pilot matching / Spot Hunting platform for Fpv Drone pilots 
-- [EmojiGo 😉](https://emojigo.app) : Emoji Keyboard Google Chrome Browser extension
+- [EmojiGo 😉](https://chromewebstore.google.com/detail/emoji-go/mfdnijcalgckckdhbfplfjaoiclaagnj) : Emoji Keyboard Google Chrome Browser extension
 
 
 
